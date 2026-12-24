@@ -1,0 +1,19 @@
+.btn-primary {
+    background-color: #222E76;
+    border-color: #222E76;
+}
+
+.btn-primary:hover {
+    background-color: #192257;
+    border-color: #192257;
+}
+
+
+.bg-success {
+    background-color: #76B729 !important;
+}
+
+
+a {
+    color: #222E76;
+}
