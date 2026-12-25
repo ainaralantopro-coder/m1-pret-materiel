@@ -1,0 +1,46 @@
+.btn-primary {
+    background-color: #222E76;
+    border-color: #222E76;
+}
+
+.btn-primary:hover {
+    background-color: #192257;
+    border-color: #192257;
+}
+
+
+.bg-success {
+    background-color: #76B729 !important;
+}
+
+
+a {
+    color: #222E76;
+}
+
+.navbar-pret {
+    background-color: #F1F6E9;
+}
+
+.navbar-pret .navbar-brand,
+.navbar-pret .nav-link {
+    color: #3F542C;
+}
+
+.navbar-pret .navbar-brand {
+    font-weight: 600;
+}
+
+.navbar-pret .nav-link:hover,
+.navbar-pret .nav-link.active {
+    color: #76B729;
+    font-weight: 600;
+}
+
+.navbar-pret .navbar-toggler {
+    border-color: #D5E3C5;
+}
+
+.navbar-pret .navbar-toggler-icon {
+    filter: none;
+}
